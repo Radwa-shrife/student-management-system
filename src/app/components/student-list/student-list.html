@@ -1,0 +1,80 @@
+<div class="list-container">
+
+  <div class="list-header">
+
+    <h2>Students List</h2>
+
+    <button
+      class="toggle-button"
+      (click)="toggleList()"
+    >
+      {{ showList ? 'Hide Students' : 'Show Students' }}
+    </button>
+
+  </div>
+
+  <div class="counters">
+
+    <div class="counter total">
+      Total: {{ students.length }}
+    </div>
+
+    <div class="counter passed">
+      Passed: {{ passedStudents }}
+    </div>
+
+    <div class="counter failed">
+      Failed: {{ failedStudents }}
+    </div>
+
+  </div>
+
+  <div class="tools">
+
+    <input
+      type="text"
+      placeholder="Search by student name"
+      [(ngModel)]="searchText"
+    >
+
+    <button
+      class="sort-button"
+      (click)="toggleSort()"
+    >
+      Sort:
+      {{ sortHighestFirst ? 'Highest First' : 'Lowest First' }}
+    </button>
+
+  </div>
+
+  @if (showList) {
+
+    @if (students.length === 0) {
+
+      <p class="empty-message">
+        No Students Found
+      </p>
+
+    } @else if (filteredStudents.length === 0) {
+
+      <p class="empty-message">
+        No matching students found
+      </p>
+
+    } @else {
+
+      @for (student of filteredStudents; track student.id) {
+
+        <app-student-card
+          [student]="student"
+          (studentDeleted)="deleteStudent($event)"
+        >
+        </app-student-card>
+
+      }
+
+    }
+
+  }
+
+</div>

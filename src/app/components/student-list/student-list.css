@@ -1,0 +1,82 @@
+.list-container {
+  padding: 24px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h2 {
+  color: #24324a;
+}
+
+.counters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.counter {
+  flex: 1;
+  padding: 12px;
+  border-radius: 6px;
+  text-align: center;
+  color: white;
+  font-weight: bold;
+}
+
+.total {
+  background-color: #2563eb;
+}
+
+.passed {
+  background-color: #22c55e;
+}
+
+.failed {
+  background-color: #ef4444;
+}
+
+.tools {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tools input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.toggle-button {
+  background-color: #475569;
+}
+
+.sort-button {
+  background-color: #7c3aed;
+}
+
+.empty-message {
+  padding: 30px;
+  text-align: center;
+  color: #64748b;
+  background-color: #f1f5f9;
+  border-radius: 8px;
+  font-size: 18px;
+}

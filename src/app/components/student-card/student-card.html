@@ -1,0 +1,61 @@
+<div
+  class="student-card"
+  [class.passed-card]="isPassed"
+  [class.failed-card]="!isPassed"
+>
+
+  <div class="student-header">
+
+    <h3>{{ student.name }}</h3>
+
+    <span
+      class="status"
+      [class.passed-status]="isPassed"
+      [class.failed-status]="!isPassed"
+    >
+      {{ passStatus }}
+    </span>
+
+  </div>
+
+  <p><strong>Age:</strong> {{ student.age }}</p>
+
+  <p><strong>Grade:</strong> {{ student.grade }}%</p>
+
+  <div class="buttons">
+
+    <button
+      class="details-button"
+      (click)="toggleDetails()"
+    >
+      {{ showDetails ? 'Hide Details' : 'Show Details' }}
+    </button>
+
+    <button
+      class="delete-button"
+      (click)="deleteStudent()"
+    >
+      Delete
+    </button>
+
+  </div>
+
+  @if (showDetails) {
+
+    <div class="details">
+
+      <p>
+        <strong>Grade Status:</strong>
+        {{ gradeStatus }}
+      </p>
+
+      <p>
+        <strong>Student ID:</strong>
+        {{ student.id }}
+      </p>
+
+    </div>
+
+  }
+
+</div>

@@ -1,0 +1,45 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  background-color: #eef2f7;
+  font-family: Arial, sans-serif;
+}
+
+.app-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 35px 20px;
+}
+
+header {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 8px;
+  color: #172033;
+  font-size: 36px;
+}
+
+header p {
+  color: #64748b;
+  font-size: 17px;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+@media (max-width: 800px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+
+  header h1 {
+    font-size: 28px;
+  }
+}
